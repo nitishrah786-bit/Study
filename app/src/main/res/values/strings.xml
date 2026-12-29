@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">My Wife</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_assistant_avatar">My Wife companion orb</string>
+    <string name="cd_welcome_banner">Warm flowing soundwave banner</string>
+    <string name="cd_mic_start">Start voice listening</string>
+    <string name="cd_mic_stop">Stop voice listening</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_speak_toggle">Toggle voice output</string>
+    <string name="cd_speak_message">Speak this message aloud</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_new_chat">Start new conversation</string>
+    <string name="cd_delete_chat">Delete conversation</string>
+    <string name="offline_banner_text">इंटरनेट बंद है: AI चैट अनुपलब्ध है। समय, बैटरी, अलार्म और सेटिंग्स कंट्रोल अभी भी काम करेंगे।</string>
+    <string name="ai_honesty_note">मैं एक AI असिस्टेंट हूँ — असली इंसानी भावनाएँ नहीं, पर प्यार से सुनने और मदद करने के लिए हमेशा तैयार हूँ।</string>
+    <string name="wake_word_info">Android का मानक माइक किसी एक आवाज़ की बायोमेट्रिक पहचान (Voice-Lock) नहीं कर सकता, इसलिए आपकी प्राइवेसी के लिए माइक केवल आपके बटन दबाने पर खुलता है। आप "Hi Madam" बोलकर प्यार से बातचीत शुरू कर सकते हैं।</string>
+    <string name="accessibility_info">Accessibility Service पूरी तरह वैकल्पिक (optional) है और डिफ़ॉल्ट रूप से बंद है। यह केवल तब चाहिए जब आप किसी ऐप के भीतर ऑटो-नेविगेशन या टेक्स्ट टाइपिंग इस्तेमाल करना चाहें।</string>
+    <string name="privacy_summary">आपकी चैट हिस्ट्री और पसंद केवल आपके फोन (Local Storage) में सेव होती हैं। कोई API key APK में हार्डकोड नहीं है।</string>
+</resources>
