@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "My Wife"
+rootProject.name = "My Love AI"
 
 include(":app")
